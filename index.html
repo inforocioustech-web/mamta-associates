@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mamta Associates — Architecture, interiors and thoughtful spaces.">
+
+  <title>Mamta Associates — Architecture & Design</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- GSAP Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Three.js: Real-time 3D Graphics -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+
+
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-name">MAMTA ASSOCIATES</span>
+      <span class="logo-caption">ARCHITECTURE · INTERIORS</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">Studio</a>
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="journal.html">Journal</a>
+    </nav>
+
+    <a href="contact.html" class="nav-contact">Let's Talk <span>↗</span></a>
+
+    <button class="menu-toggle" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">JAIPUR · INDIA — EST. 2012</p>
+
+        <h1>
+          Spaces that<br>
+          <em>feel like</em> stories.
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-description">
+            We shape thoughtful architecture and interiors
+            that bring beauty, purpose and everyday life together.
+          </p>
+
+          <a href="projects.html" class="text-link">
+            EXPLORE OUR WORK <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+    
+
+<div class="hero-image architecture-hero">
+
+    <canvas id="architectureCanvas"></canvas>
+
+    <div class="architecture-caption">
+        <span>FROM BLUEPRINT TO REALITY</span>
+        <span>3D ARCHITECTURAL STUDY — 001</span>
+    </div>
+
+</div>
+
+      <div class="hero-index">01 — 06</div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="intro section-padding">
+      <div class="section-label">01 / OUR APPROACH</div>
+
+      <div class="intro-content">
+        <p class="eyebrow">DESIGNING WITH INTENTION</p>
+
+        <h2>
+          Architecture is not just about buildings.
+          It's about <em>how we experience</em> the spaces around us.
+        </h2>
+
+        <div class="intro-footer">
+          <p>
+            At Mamta Associates, we believe every space has a story.
+            Our approach brings together thoughtful planning,
+            timeless materials and a deep understanding of the people
+            who inhabit them.
+          </p>
+
+          <a href="about.html" class="text-link">
+            DISCOVER OUR STUDIO <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="featured-project section-padding">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / SELECTED WORK</p>
+          <h2>Spaces in focus<span>.</span></h2>
+        </div>
+
+        <a href="projects.html" class="text-link">
+          VIEW ALL PROJECTS <span>↗</span>
+        </a>
+      </div>
+
+      <a href="projects.html" class="project-card">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90"
+            alt="Contemporary residence with natural materials"
+          >
+          <span class="project-number">01</span>
+          <span class="project-arrow">↗</span>
+        </div>
+
+        <div class="project-info">
+          <div>
+            <h3>The Quiet Residence</h3>
+            <p>Residential Architecture</p>
+          </div>
+          <span>JAIPUR, INDIA · 2025</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Services -->
+    <section class="services section-padding">
+      <div class="section-label">03 / WHAT WE DO</div>
+
+      <div class="services-content">
+        <p class="eyebrow">OUR EXPERTISE</p>
+        <h2>Thoughtful design.<br><em>Meaningful spaces.</em></h2>
+
+        <div class="service-list">
+          <a href="services.html" class="service-item">
+            <span>01</span>
+            <h3>Architecture</h3>
+            <span class="service-arrow">↗</span>
+          </a>
+
+          <a href="services.html" class="service-item">
+            <span>02</span>
+            <h3>Interior Design</h3>
+            <span class="service-arrow">↗</span>
+          </a>
+
+          <a href="services.html" class="service-item">
+            <span>03</span>
+            <h3>Space Planning</h3>
+            <span class="service-arrow">↗</span>
+          </a>
+
+          <a href="services.html" class="service-item">
+            <span>04</span>
+            <h3>Project Consultation</h3>
+            <span class="service-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section class="closing-section">
+      <div class="closing-image">
+        <img
+          src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2000&q=90"
+          alt="Beautiful minimal architectural space"
+        >
+      </div>
+
+      <div class="closing-content">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's create something <em>lasting.</em></h2>
+        <a href="contact.html" class="light-link">
+          START A CONVERSATION <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="index.html" class="footer-logo">MAMTA ASSOCIATES.</a>
+      <p>Creating spaces with purpose and perspective.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 MAMTA ASSOCIATES</span>
+      <span>JAIPUR, INDIA</span>
+      <a href="contact.html">GET IN TOUCH ↗</a>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
