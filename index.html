@@ -1,230 +1,135 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mamta Associates — Architecture, interiors and thoughtful spaces.">
-
-  <title>Mamta Associates — Architecture & Design</title>
-
-  <!-- Google Fonts -->
+  <meta name="description" content="Mamta Associates is an architecture and interior design studio in Jaipur, creating thoughtful spaces with clarity, character and purpose.">
+  <title>Mamta Associates — Architecture & Interior Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Main stylesheet -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- GSAP Animation Library -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-  <!-- Three.js: Real-time 3D Graphics -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
 </head>
-
-
 <body>
-
-  <!-- Navigation -->
-  <header class="site-header">
-    <a href="index.html" class="logo">
-      <span class="logo-name">MAMTA ASSOCIATES</span>
-      <span class="logo-caption">ARCHITECTURE · INTERIORS</span>
+  <div class="preloader"><span>MA</span><i></i></div>
+  <header class="header">
+    <a class="identity" href="#home" aria-label="Mamta Associates home">
+      <span class="monogram">MA</span><span class="identity-name">MAMTA <b>ASSOCIATES</b><small>ARCHITECTURE · INTERIORS</small></span>
     </a>
-
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">Studio</a>
-      <a href="projects.html">Projects</a>
-      <a href="services.html">Services</a>
-      <a href="journal.html">Journal</a>
+    <button class="menu-button" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="navigation">
+      <a href="#studio">Studio</a><a href="#expertise">Expertise</a><a href="#approach">Approach</a><a href="#work">Selected work</a><a href="#insights">Insights</a>
+      <a class="nav-contact" href="#contact">Start a project <span>↗</span></a>
     </nav>
-
-    <a href="contact.html" class="nav-contact">Let's Talk <span>↗</span></a>
-
-    <button class="menu-toggle" aria-label="Open menu">
-      <span></span>
-      <span></span>
-    </button>
   </header>
 
-  <main>
-
-    <!-- Hero Section -->
+  <main id="home">
     <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85">
+        <source src="assets/architecture-hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
       <div class="hero-content">
-        <p class="eyebrow hero-eyebrow">JAIPUR · INDIA — EST. 2012</p>
-
-        <h1>
-          Spaces that<br>
-          <em>feel like</em> stories.
-        </h1>
-
-        <div class="hero-bottom">
-          <p class="hero-description">
-            We shape thoughtful architecture and interiors
-            that bring beauty, purpose and everyday life together.
-          </p>
-
-          <a href="projects.html" class="text-link">
-            EXPLORE OUR WORK <span>↗</span>
-          </a>
-        </div>
+        <p class="eyebrow light reveal">ARCHITECTURE · INTERIORS · LANDSCAPE &nbsp; / &nbsp; JAIPUR, INDIA</p>
+        <h1 class="reveal">Thoughtful spaces.<br><em>Meaningful living.</em></h1>
+        <p class="hero-description reveal">We bring ideas, people and places together to create environments with purpose, warmth and a lasting sense of belonging.</p>
+        <div class="hero-links reveal"><a class="button button-peach" href="#work">Explore our work <span>↗</span></a><a class="light-link" href="#studio">Discover the studio <span>↓</span></a></div>
       </div>
-
-    
-
-<div class="hero-image architecture-hero">
-
-    <canvas id="architectureCanvas"></canvas>
-
-    <div class="architecture-caption">
-        <span>FROM BLUEPRINT TO REALITY</span>
-        <span>3D ARCHITECTURAL STUDY — 001</span>
-    </div>
-
-</div>
-
-      <div class="hero-index">01 — 06</div>
+      <div class="hero-caption"><span>01 / DESIGN · PLAN · BUILD</span><span>MOVE THROUGH THE MAKING OF A PLACE</span></div>
+      <a class="scroll-cue" href="#studio" aria-label="Scroll to studio">↓</a>
     </section>
 
-    <!-- Intro Section -->
-    <section class="intro section-padding">
-      <div class="section-label">01 / OUR APPROACH</div>
+    <section class="intro section" id="studio">
+      <div class="section-label reveal"><span>01</span><span>THE STUDIO</span></div>
+      <div class="intro-main">
+        <p class="eyebrow reveal">A DESIGN PRACTICE ROOTED IN PEOPLE AND PLACE</p>
+        <h2 class="reveal">We believe the best spaces are not simply designed to be seen. They are designed to be <em>experienced.</em></h2>
+        <div class="intro-bottom reveal"><p>Mamta Associates is an architecture and interior design studio based in Jaipur. Our work begins with understanding how a space should feel, function and evolve. We combine clear planning with a thoughtful eye for material, proportion, light and detail.</p><a class="circle-arrow" href="#expertise" aria-label="Explore expertise">↘</a></div>
+      </div>
+    </section>
 
-      <div class="intro-content">
-        <p class="eyebrow">DESIGNING WITH INTENTION</p>
+    <section class="statement-strip">
+      <div><span>01</span> CONTEXT BEFORE FORM</div><div><span>02</span> CLARITY IN EVERY DETAIL</div><div><span>03</span> SPACES MADE FOR PEOPLE</div>
+    </section>
 
-        <h2>
-          Architecture is not just about buildings.
-          It's about <em>how we experience</em> the spaces around us.
-        </h2>
+    <section class="expertise section" id="expertise">
+      <div class="section-heading reveal"><div><p class="eyebrow">OUR EXPERTISE</p><h2>One vision.<br><em>Many dimensions.</em></h2></div><p>From the first conversation to the final material selection, we look at each project as a connected whole — balancing the big picture with the details that make it personal.</p></div>
+      <div class="expertise-grid">
+        <article class="expertise-card reveal"><div class="expertise-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Contemporary architecture with warm natural materials"></div><div class="card-meta"><span>01 / BUILT ENVIRONMENT</span><span>↗</span></div><h3>Architecture</h3><p>We shape buildings around their setting, purpose and people. Our architectural thinking considers site, orientation, circulation, proportion and the relationship between indoor and outdoor life.</p><a href="#contact">Discuss an architecture project <b>↗</b></a></article>
+        <article class="expertise-card reveal"><div class="expertise-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Warm and elegant interior design"></div><div class="card-meta"><span>02 / SPACES WITH CHARACTER</span><span>↗</span></div><h3>Interior Design</h3><p>We create considered interiors through thoughtful layouts, tactile materials, lighting, furniture and colour — spaces that feel cohesive, comfortable and individual.</p><a href="#contact">Discuss an interior project <b>↗</b></a></article>
+        <article class="expertise-card reveal"><div class="expertise-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85" alt="Modern home opening onto a landscaped garden"></div><div class="card-meta"><span>03 / OUTDOOR CONNECTION</span><span>↗</span></div><h3>Landscape Design</h3><p>We bring built and natural elements into balance with outdoor spaces that invite movement, pause and connection to the surrounding environment.</p><a href="#contact">Discuss a landscape project <b>↗</b></a></article>
+      </div>
+    </section>
 
-        <div class="intro-footer">
-          <p>
-            At Mamta Associates, we believe every space has a story.
-            Our approach brings together thoughtful planning,
-            timeless materials and a deep understanding of the people
-            who inhabit them.
-          </p>
+    <section class="studio-feature">
+      <div class="feature-photo reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1500&q=85" alt="Sunlit architectural interior with refined materials"></div>
+      <div class="feature-text reveal"><p class="eyebrow">OUR DESIGN PHILOSOPHY</p><h2>Quiet confidence.<br><em>Considered choices.</em></h2><p>We are drawn to spaces that feel effortless but are carefully thought through. Natural textures, balanced compositions, meaningful transitions and a strong connection to daylight form the foundation of our design language.</p><p>Rather than following a fixed style, we respond to each brief with curiosity — allowing the character of the people, place and purpose to guide the outcome.</p><a class="under-link" href="#approach">Explore our approach <span>↗</span></a></div>
+    </section>
 
-          <a href="about.html" class="text-link">
-            DISCOVER OUR STUDIO <span>↗</span>
-          </a>
+    <section class="approach section" id="approach">
+      <div class="section-heading reveal"><div><p class="eyebrow">HOW WE WORK</p><h2>A thoughtful process<br><em>from start to finish.</em></h2></div><p>Good outcomes come from good conversations. Our process creates a clear path from early ideas to a resolved design, with collaboration and communication throughout.</p></div>
+      <div class="approach-layout">
+        <div class="approach-aside reveal"><span class="big-number">04</span><p>CONNECTED STAGES.<br>ONE SHARED DIRECTION.</p><img src="https://images.unsplash.com/photo-1503387762-592dee58c88b?auto=format&fit=crop&w=900&q=85" alt="Architectural drawings and design planning"></div>
+        <div class="steps">
+          <article class="step reveal"><span>01</span><div><h3>Discover & define</h3><p>We listen, ask questions and understand the brief, site, aspirations, practical needs and priorities that will shape the project.</p><small>BRIEF · SITE · GOALS</small></div><b>↗</b></article>
+          <article class="step reveal"><span>02</span><div><h3>Concept & explore</h3><p>We develop the initial design direction through spatial ideas, layouts, mood, material references and conversations.</p><small>IDEAS · LAYOUTS · DIRECTION</small></div><b>↗</b></article>
+          <article class="step reveal"><span>03</span><div><h3>Detail & coordinate</h3><p>We refine the selected direction, resolve important details and coordinate the information needed to move forward.</p><small>DESIGN · DRAWINGS · DETAILS</small></div><b>↗</b></article>
+          <article class="step reveal"><span>04</span><div><h3>Realise & review</h3><p>We support the transition from design intent to a finished environment, keeping the original vision and quality in focus.</p><small>EXECUTION · REVIEW · COMPLETION</small></div><b>↗</b></article>
         </div>
       </div>
     </section>
 
-    <!-- Featured Project -->
-    <section class="featured-project section-padding">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">02 / SELECTED WORK</p>
-          <h2>Spaces in focus<span>.</span></h2>
-        </div>
-
-        <a href="projects.html" class="text-link">
-          VIEW ALL PROJECTS <span>↗</span>
-        </a>
-      </div>
-
-      <a href="projects.html" class="project-card">
-        <div class="project-image">
-          <img
-            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90"
-            alt="Contemporary residence with natural materials"
-          >
-          <span class="project-number">01</span>
-          <span class="project-arrow">↗</span>
-        </div>
-
-        <div class="project-info">
-          <div>
-            <h3>The Quiet Residence</h3>
-            <p>Residential Architecture</p>
-          </div>
-          <span>JAIPUR, INDIA · 2025</span>
-        </div>
-      </a>
-    </section>
-
-    <!-- Services -->
-    <section class="services section-padding">
-      <div class="section-label">03 / WHAT WE DO</div>
-
-      <div class="services-content">
-        <p class="eyebrow">OUR EXPERTISE</p>
-        <h2>Thoughtful design.<br><em>Meaningful spaces.</em></h2>
-
-        <div class="service-list">
-          <a href="services.html" class="service-item">
-            <span>01</span>
-            <h3>Architecture</h3>
-            <span class="service-arrow">↗</span>
-          </a>
-
-          <a href="services.html" class="service-item">
-            <span>02</span>
-            <h3>Interior Design</h3>
-            <span class="service-arrow">↗</span>
-          </a>
-
-          <a href="services.html" class="service-item">
-            <span>03</span>
-            <h3>Space Planning</h3>
-            <span class="service-arrow">↗</span>
-          </a>
-
-          <a href="services.html" class="service-item">
-            <span>04</span>
-            <h3>Project Consultation</h3>
-            <span class="service-arrow">↗</span>
-          </a>
-        </div>
+    <section class="design-lens">
+      <div class="lens-heading reveal"><p class="eyebrow light">THE WAY WE SEE A SPACE</p><h2>Details create<br><em>the whole feeling.</em></h2></div>
+      <div class="lens-grid">
+        <article class="lens-card reveal"><span>01 / LIGHT</span><h3>Natural rhythm</h3><p>Daylight, shade and the way a room changes through the day.</p></article>
+        <article class="lens-card reveal"><span>02 / MATERIAL</span><h3>Honest texture</h3><p>Surfaces that invite touch and gain character over time.</p></article>
+        <article class="lens-card reveal"><span>03 / PROPORTION</span><h3>Quiet balance</h3><p>Scale, openness and transitions that feel intuitive.</p></article>
+        <article class="lens-card reveal"><span>04 / FUNCTION</span><h3>Everyday ease</h3><p>Layouts that support real routines and changing needs.</p></article>
       </div>
     </section>
 
-    <!-- Closing Section -->
-    <section class="closing-section">
-      <div class="closing-image">
-        <img
-          src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2000&q=90"
-          alt="Beautiful minimal architectural space"
-        >
-      </div>
-
-      <div class="closing-content">
-        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-        <h2>Let's create something <em>lasting.</em></h2>
-        <a href="contact.html" class="light-link">
-          START A CONVERSATION <span>↗</span>
-        </a>
+    <section class="work section" id="work">
+      <div class="section-heading reveal"><div><p class="eyebrow">SELECTED VISUAL DIRECTIONS</p><h2>Spaces to imagine.<br><em>Possibilities to explore.</em></h2></div><p>These visual examples are mood and concept references for this website demo, not a claim of completed studio projects. Replace them with approved Mamta Associates work before publishing as a portfolio.</p></div>
+      <div class="work-grid">
+        <article class="work-card work-wide reveal"><a href="#contact"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=85" alt="Contemporary home interior with natural stone and warm wood"><span class="work-open">↗</span></a><div><div><span>RESIDENTIAL / CONCEPT DIRECTION</span><h3>The Courtyard Residence</h3></div><b>01</b></div></article>
+        <article class="work-card reveal"><a href="#contact"><img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1200&q=85" alt="Minimal contemporary living room"><span class="work-open">↗</span></a><div><div><span>INTERIORS / CONCEPT DIRECTION</span><h3>Soft Geometry</h3></div><b>02</b></div></article>
+        <article class="work-card reveal"><a href="#contact"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85" alt="Modern residence with calm neutral palette"><span class="work-open">↗</span></a><div><div><span>RESIDENTIAL / CONCEPT DIRECTION</span><h3>Material Stories</h3></div><b>03</b></div></article>
+        <article class="work-card reveal"><a href="#contact"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85" alt="Architectural space with generous daylight"><span class="work-open">↗</span></a><div><div><span>ARCHITECTURE / CONCEPT DIRECTION</span><h3>Light & Volume</h3></div><b>04</b></div></article>
       </div>
     </section>
 
+    <section class="materials section">
+      <div class="materials-image reveal"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85" alt="Interior materials, warm wood and natural textures"></div>
+      <div class="materials-copy reveal"><p class="eyebrow">MATERIAL PALETTE</p><h2>Grounded in<br><em>natural character.</em></h2><p>Material choices shape how a space looks, feels and ages. We explore combinations that bring warmth and clarity without overwhelming the architecture.</p><div class="swatches"><div><i style="background:#F3F0E8"></i><span>Warm Ivory</span></div><div><i style="background:#D98B65"></i><span>Burnt Peach</span></div><div><i style="background:#526F98"></i><span>Dusty Blue</span></div><div><i style="background:#202C3C"></i><span>Deep Navy</span></div><div><i style="background:#E5DED2"></i><span>Soft Stone</span></div></div></div>
+    </section>
+
+    <section class="insights section" id="insights">
+      <div class="section-heading reveal"><div><p class="eyebrow">NOTES FROM THE STUDIO</p><h2>Ideas worth<br><em>looking closer at.</em></h2></div><p>Design is a series of observations and decisions. These are a few themes that continue to inform the way we think about spaces.</p></div>
+      <div class="insight-grid">
+        <article class="insight-card reveal"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85" alt="Natural textures in a contemporary room"><span>DESIGN NOTES / 01</span><h3>The quiet impact of texture</h3><p>Why a thoughtful mix of tactile finishes can make a space feel layered and welcoming.</p></article>
+        <article class="insight-card reveal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Sunlight in a modern architectural space"><span>ARCHITECTURE / 02</span><h3>Designing with daylight</h3><p>Light can guide movement, create atmosphere and make everyday moments feel different.</p></article>
+        <article class="insight-card reveal"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Landscape and architecture together"><span>PROCESS / 03</span><h3>Inside and outside, connected</h3><p>How thresholds, views and planted edges can create a stronger relationship with place.</p></article>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <div class="faq-intro reveal"><p class="eyebrow">A FEW FIRST QUESTIONS</p><h2>Starting with<br><em>the essentials.</em></h2><p>Every project begins with a conversation. Here are a few useful things to know before getting in touch.</p></div>
+      <div class="faq-list">
+        <details class="reveal"><summary>What kind of projects do you work on?<span>+</span></summary><p>Our areas of focus include architecture, interior design and landscape design. Share your project type and requirements with us so we can understand how best to assist.</p></details>
+        <details class="reveal"><summary>When should I get in touch?<span>+</span></summary><p>Ideally, involve the design team early — when you are considering a site, planning a renovation or beginning to define the brief. Early conversations can help clarify priorities.</p></details>
+        <details class="reveal"><summary>What should I share in the first conversation?<span>+</span></summary><p>A short description of the project, its location, approximate size, timeline, references you like and any initial plans or photographs are a helpful starting point.</p></details>
+        <details class="reveal"><summary>Do you work with clients outside Jaipur?<span>+</span></summary><p>Tell us where your project is located and what support you are looking for. We can discuss the scope and practical requirements together.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-top reveal"><p class="eyebrow light">YOUR IDEA IS A GOOD PLACE TO START</p><h2>Have a space<br>in mind? <em>Let’s talk.</em></h2><p>Tell us what you are imagining, what you need and what matters most. We would be glad to begin the conversation.</p><a class="button button-ivory" href="mailto:hello@mamtaassociates.com">Start a conversation <span>↗</span></a></div>
+      <div class="contact-bottom"><div><span>FIND US</span><p>Jaipur, Rajasthan<br>India</p></div><div><span>WRITE TO US</span><p><a href="mailto:hello@mamtaassociates.com">hello@mamtaassociates.com</a></p></div><div><span>FOLLOW ALONG</span><p>Instagram · LinkedIn</p></div><div><span>BACK TO TOP</span><p><a href="#home">Return to beginning ↑</a></p></div></div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a href="index.html" class="footer-logo">MAMTA ASSOCIATES.</a>
-      <p>Creating spaces with purpose and perspective.</p>
-    </div>
-
-    <div class="footer-bottom">
-      <span>© 2026 MAMTA ASSOCIATES</span>
-      <span>JAIPUR, INDIA</span>
-      <a href="contact.html">GET IN TOUCH ↗</a>
-    </div>
-  </footer>
-
-  <!-- Main JavaScript -->
+  <footer><a class="identity footer-identity" href="#home"><span class="monogram">MA</span><span class="identity-name">MAMTA <b>ASSOCIATES</b><small>ARCHITECTURE · INTERIORS</small></span></a><span>© 2026 MAMTA ASSOCIATES</span><span>THOUGHTFUL SPACES · JAIPUR, INDIA</span></footer>
   <script src="js/script.js"></script>
-
 </body>
 </html>
